@@ -25,6 +25,17 @@ At **Dinesh AI Academy** you design, build and ship **production-grade LLM appli
 
 <br/>
 
+## Our platforms
+
+| | Platform | What you'll find |
+|:--:|---|---|
+| 🌐 | **[Official Website](https://dineshaiacademy.com)** · `dineshaiacademy.com` | Programs, upcoming batches, blog & discovery calls |
+| 🛒 | **[Course Store](https://store.dineshaiacademy.com)** · `store.dineshaiacademy.com` | Self-paced courses and learning resources |
+| 🎓 | **[Student LMS](https://lms.dineshaiacademy.com)** · `lms.dineshaiacademy.com` | Student login — lessons, labs & recordings |
+| 🚀 | **[Juniors Wings](https://juniors.dineshaiacademy.com)** · `juniors.dineshaiacademy.com` | AI classes for kids & teens (ages 6–17) |
+
+<br/>
+
 ## Programs
 
 | | Program | Best for |
