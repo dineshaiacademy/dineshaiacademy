@@ -1,44 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:7C3AED&height=220&section=header&text=Dinesh%20AI%20Academy&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Professional%20AI%20Engineering%20Training&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Dinesh AI Academy" />
+<a href="https://dineshaiacademy.com"><img src="assets/banner.svg" width="100%" alt="Dinesh AI Academy — Build Real AI Apps, RAG & Agents. Become an AI Engineer." /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=720&lines=Production-grade+Generative+AI;LLMs+%E2%80%A2+RAG+%E2%80%A2+AI+Agents+%E2%80%A2+MCP;Hands-on+bootcamps+for+engineers+%26+teams" alt="Typing SVG" />
+<br/>
 
-<p>
-  <a href="https://dineshaiacademy.com"><img src="https://img.shields.io/badge/Website-dineshaiacademy.com-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:support@dineshaiacademy.com"><img src="https://img.shields.io/badge/Email-support%40dineshaiacademy.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://dineshaiacademy.com"><img src="https://img.shields.io/badge/Website-dineshaiacademy.com-10233F?style=for-the-badge&logo=googlechrome&logoColor=FBBF24" alt="Website" /></a>
+<a href="https://dineshaiacademy.com/batches.html"><img src="https://img.shields.io/badge/Upcoming%20Batches-F59E0B?style=for-the-badge&logo=googlecalendar&logoColor=0A1730" alt="Upcoming batches" /></a>
+<a href="https://wa.me/919559535559"><img src="https://img.shields.io/badge/WhatsApp-+91%2095595%2035559-10233F?style=for-the-badge&logo=whatsapp&logoColor=FBBF24" alt="WhatsApp" /></a>
+<a href="mailto:support@dineshaiacademy.com"><img src="https://img.shields.io/badge/Email-support%40dineshaiacademy.com-10233F?style=for-the-badge&logo=maildotru&logoColor=FBBF24" alt="Email" /></a>
 
 </div>
 
----
+<br/>
 
-## 👋 About
+## About
 
-**Dinesh AI Academy** trains engineers, developers and teams to **build and ship real AI systems** — not just demos.
-Every program is live, hands-on and project-driven: you leave with working code, a deployed app and the judgement to make it safe in production.
+**Live AI mentoring by an industry practitioner** — 1:1 or in batches, for learners in India and worldwide.
 
-- 🎯 **Mission:** turn professionals into confident AI engineers
-- 🛠️ **Focus:** LLM apps, RAG, AI agents, MCP, guardrails & evaluation
-- 🏢 **For:** individual learners, engineering teams and enterprises
-- 📫 **Reach us:** [support@dineshaiacademy.com](mailto:support@dineshaiacademy.com)
+At **Dinesh AI Academy** you design, build and ship **production-grade LLM applications, RAG systems and AI agents** — not toy demos. Every program is live, instructor-led and project-driven, so you finish with working code, a deployed app and the judgement to run it safely in production.
 
----
+> **Skills Today. Lead Tomorrow.**
 
-## 🚀 Programs
+<br/>
 
-| Program | What you build |
-|---|---|
-| **5-Day AI Bootcamp** | End-to-end GenAI apps, from prompting to deployed agents — [repo](https://github.com/dineshaiacademy/5-day-ai-bootcamp) |
-| **RAG Engineering** | Retrieval pipelines with chunking, embeddings, vector search & evaluation |
-| **AI Agents + MCP** | LangGraph agents with custom MCP servers, tool use and human approval |
-| **Guardrails & Observability** | PII protection, prompt-injection defence, tracing with LangSmith |
-| **No-Code AI** | Assistants in ChatGPT / Claude and Copilot Studio agents for Microsoft Teams |
-| **Corporate Training** | Tailored workshops for teams and leadership |
+## Programs
 
----
+| | Program | Best for |
+|:--:|---|---|
+| 🧠 | **[AI Engineering Program](https://dineshaiacademy.com/full-ai-course.html)** | Going deep: LLM apps, RAG, agents, evaluation & deployment |
+| ⚡ | **[3-Day AI Builder Bootcamp](https://dineshaiacademy.com/bootcamp.html)** | A fast, hands-on start — build and ship in three days |
+| 🤖 | **[AI Coding Agents](https://dineshaiacademy.com/ai-coding-agents-training.html)** | Developers who want to code faster with AI agents |
+| ⚙️ | **[AI Automation](https://dineshaiacademy.com/ai-automation-training.html)** | Automating real business workflows with AI |
+| 🏢 | **[Custom Training](https://dineshaiacademy.com/custom-ai-training.html)** | Teams & companies — tailored corporate workshops |
 
-## 🧰 Tech Stack
+<div align="center">
+
+<a href="https://dineshaiacademy.com/full-ai-course.html"><img src="https://img.shields.io/badge/Explore%20AI%20Engineering%20Program-F59E0B?style=for-the-badge&logoColor=0A1730" alt="Explore AI Engineering Program" /></a>
+<a href="https://dineshaiacademy.com/bootcamp.html"><img src="https://img.shields.io/badge/Start%20with%20the%203--Day%20Bootcamp-10233F?style=for-the-badge" alt="Start with the 3-Day Bootcamp" /></a>
+
+</div>
+
+<br/>
+
+## What you'll build
+
+- **RAG systems** — chunking, embeddings, vector search and evaluation
+- **AI agents with MCP** — LangGraph agents that use real tools through custom MCP servers
+- **Safe AI in production** — PII protection, prompt-injection defence, human approval and LangSmith tracing
+- **No-code assistants** — ChatGPT / Claude assistants and Copilot Studio agents for Microsoft Teams
+
+<br/>
+
+## Tech stack
 
 <div align="center">
 
@@ -46,25 +59,33 @@ Every program is live, hands-on and project-driven: you leave with working code,
 
 <br/><br/>
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-10233F?style=flat-square&logo=openai&logoColor=FBBF24)
+![Claude](https://img.shields.io/badge/Claude-10233F?style=flat-square&logo=anthropic&logoColor=FBBF24)
+![LangChain](https://img.shields.io/badge/LangChain-10233F?style=flat-square&logo=langchain&logoColor=FBBF24)
+![LangGraph](https://img.shields.io/badge/LangGraph-10233F?style=flat-square&logo=langgraph&logoColor=FBBF24)
+![MCP](https://img.shields.io/badge/MCP-10233F?style=flat-square&logo=modelcontextprotocol&logoColor=FBBF24)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-10233F?style=flat-square&logo=huggingface&logoColor=FBBF24)
+![Streamlit](https://img.shields.io/badge/Streamlit-10233F?style=flat-square&logo=streamlit&logoColor=FBBF24)
+![Jupyter](https://img.shields.io/badge/Jupyter-10233F?style=flat-square&logo=jupyter&logoColor=FBBF24)
 
 </div>
 
----
+<br/>
+
+## Open resources
+
+- 📓 **[5-Day AI Bootcamp](https://github.com/dineshaiacademy/5-day-ai-bootcamp)** — notebooks and code from the bootcamp
+- ✍️ **[Blog](https://dineshaiacademy.com/blog/)** — practical guides on LLMs, RAG and agents
+- ⭐ **[Student Reviews](https://dineshaiacademy.com/reviews.html)** · ❓ **[FAQs](https://dineshaiacademy.com/faq.html)**
+
+<br/>
 
 <div align="center">
 
-### 🤝 Learn with us · Train your team · Build real AI
+### Ready to become an AI engineer?
 
-<a href="https://dineshaiacademy.com"><img src="https://img.shields.io/badge/Explore%20Programs-→-7C3AED?style=for-the-badge" alt="Explore programs" /></a>
+<a href="https://dineshaiacademy.com"><img src="https://img.shields.io/badge/Book%20a%20Discovery%20Call-F59E0B?style=for-the-badge&logo=googlecalendar&logoColor=0A1730" alt="Book a Discovery Call" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" alt="" />
+<sub>© Dinesh AI Academy · <a href="https://dineshaiacademy.com">dineshaiacademy.com</a> · Skills Today. Lead Tomorrow.</sub>
 
 </div>
