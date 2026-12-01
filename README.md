@@ -8,6 +8,8 @@
 <a href="https://dineshaiacademy.com/batches.html"><img src="https://img.shields.io/badge/Upcoming%20Batches-F59E0B?style=for-the-badge&logo=googlecalendar&logoColor=0A1730" alt="Upcoming batches" /></a>
 <a href="https://wa.me/919559535559"><img src="https://img.shields.io/badge/WhatsApp-+91%2095595%2035559-10233F?style=for-the-badge&logo=whatsapp&logoColor=FBBF24" alt="WhatsApp" /></a>
 <a href="mailto:support@dineshaiacademy.com"><img src="https://img.shields.io/badge/Email-support%40dineshaiacademy.com-10233F?style=for-the-badge&logo=maildotru&logoColor=FBBF24" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/dinesh-kushwahaa/"><img src="https://img.shields.io/badge/LinkedIn-Dinesh%20Kushwahaa-10233F?style=for-the-badge&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@dineshaiacademy"><img src="https://img.shields.io/badge/YouTube-@dineshaiacademy-10233F?style=for-the-badge&logo=youtube&logoColor=FBBF24" alt="YouTube" /></a>
 
 </div>
 
