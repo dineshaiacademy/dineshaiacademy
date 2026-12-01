@@ -59,16 +59,6 @@ Every program is live, hands-on and project-driven: you leave with working code,
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshaiacademy&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph" />
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Learn with us · Train your team · Build real AI
