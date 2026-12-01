@@ -87,6 +87,7 @@ At **Dinesh AI Academy** you design, build and ship **production-grade LLM appli
 
 ## Open resources
 
+- 🧩 **[SAP HANA Analyst for Claude Desktop](https://github.com/dineshaiacademy/sap-hana-analyst-claude-extension)** — open-source MCP extension: ask your SAP HANA data in plain English (34 read-only tools · Windows, macOS & Linux)
 - 📓 **[5-Day AI Bootcamp](https://github.com/dineshaiacademy/5-day-ai-bootcamp)** — notebooks and code from the bootcamp
 - ✍️ **[Blog](https://dineshaiacademy.com/blog/)** — practical guides on LLMs, RAG and agents
 - ⭐ **[Student Reviews](https://dineshaiacademy.com/reviews.html)** · ❓ **[FAQs](https://dineshaiacademy.com/faq.html)**
